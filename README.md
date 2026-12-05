@@ -1,102 +1,46 @@
 
-# Hawaiʻi Island WebGIS
+# Module 6 — WebGIS with Leaflet
 
-**GIST 604B – Open Source GIS | University of Arizona | Fall 2026**
+**Student:** Courtney Campbell  
+**Course:** GIST 604B – Open Source GIS  
+**Module:** 6 – WebGIS with Leaflet  
+**University of Arizona**
 
-## Project Overview
+## Project Description
 
-This project is an interactive web mapping application developed using Leaflet, HTML, CSS, and JavaScript.
+This project demonstrates the development of an interactive web-based GIS application for Hawaiʻi Island using Leaflet and open-source web technologies. The application integrates geographic datasets, interactive map layers, feature popups, and layer controls to provide a browser-based geographic visualization experience.
 
-The application focuses on Hawaiʻi Island and visualizes public schools, transportation networks, and 2020 U.S. Census tracts.
+## Tools and Technologies
 
-## Technologies Used
-
-- Leaflet.js
-- HTML5
-- CSS3
+- Leaflet
+- HTML
+- CSS
 - JavaScript
 - GeoJSON
-- OpenStreetMap
-- Node.js and npm
+- Visual Studio Code
 - Git and GitHub
+- GitHub Pages
+- Hawaiʻi Statewide GIS Program
 
-## Datasets
+## What I Did
 
-### Public Schools
-**File:** `data/Public_Schools.geojson`
+- Developed an interactive web GIS application focused on Hawaiʻi Island.
+- Imported and displayed geographic datasets using GeoJSON.
+- Customized map symbology, feature popups, and interactive map controls.
+- Implemented layer controls that allow users to toggle geographic datasets on and off.
+- Published the completed web GIS application using GitHub Pages.
 
-Displays public schools as interactive point markers.
+## How to View / Run
 
-School popups provide:
-- School name
-- School type
-- School code
+The interactive web GIS application can be accessed through GitHub Pages:
 
-### Hawaiʻi County Roads
-**File:** `data/Roads_-_Hawaii_County.geojson`
+[Hawaiʻi Island WebGIS](https://ccampbell221.github.io/gist604b-webgis-leaflet-fa26/)
 
-Displays the road network across Hawaiʻi Island.
-
-### 2020 Census Tracts
-**File:** `data/2020_Census_Tracts.geojson`
-
-Displays census tract boundaries for geographic reference.
-
-## Interactive Map Features
-
-- OpenStreetMap basemap
-- Interactive zooming and panning
-- Public school markers and information popups
-- Hawaiʻi County road network
-- 2020 census tract boundaries
-- Layer visibility controls
-- Scale bar displaying metric and imperial units
+The application can also be run locally by cloning the repository and opening the application through a local development server.
 
 ## Repository Structure
 
-```text
-gist604b-webgis-leaflet-fa26/
-├── css/
-│   └── style.css
-├── data/
-│   ├── 2020_Census_Tracts.geojson
-│   ├── Public_Schools.geojson
-│   └── Roads_-_Hawaii_County.geojson
-├── js/
-│   └── main.js
-├── index.html
-├── package.json
-├── package-lock.json
-└── README.md
-```
-
-## Running the Application Locally
-
-1. Clone or download the repository.
-2. Open the project folder in VS Code.
-3. Open the integrated terminal.
-4. Install dependencies:
-
-   `npm install`
-
-5. Start the development server:
-
-   `npm start`
-
-6. Open the application in your browser:
-
-   `http://localhost:8080`
-
-## Course Information
-
-**Course:** GIST 604B – Open Source GIS
-
-**Institution:** University of Arizona
-
-**Semester:** Fall 2026
-
-## Data and Map Attribution
-
-Basemap: © OpenStreetMap contributors.
-
-Thematic layers: Hawaiʻi GIS data resources and U.S. Census geographic data.
+- `index.html` — Main web application page.
+- GeoJSON datasets — Geographic features displayed within the interactive map.
+- JavaScript and CSS — Application functionality and visual styling.
+- `README.md` — Project documentation.
