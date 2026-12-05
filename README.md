@@ -34,7 +34,7 @@ This project demonstrates the development of an interactive web-based GIS applic
 
 The interactive web GIS application can be accessed through GitHub Pages:
 
-[Hawaiʻi Island WebGIS](https://ccampbell221.github.io/gist604b-webgis-leaflet-fa26/)
+[Hawaiʻi Island WebGIS](https://ccampbell221.github.io/gist604b-webgis-leaflet/)
 
 The application can also be run locally by cloning the repository and opening the application through a local development server.
 
